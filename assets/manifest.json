@@ -1,0 +1,17 @@
+{
+  "sfx": [
+    "assets/sfx/sfx_glitch_zap.wav",
+    "assets/sfx/sfx_impact_hit.wav",
+    "assets/sfx/sfx_riser_2s.wav",
+    "assets/sfx/sfx_shutter_flash.wav",
+    "assets/sfx/sfx_sub_drop.wav",
+    "assets/sfx/sfx_whoosh_fast.wav"
+  ],
+  "overlays": [
+    "assets/overlays/glow_flare_screen.png",
+    "assets/overlays/scanlines.png",
+    "assets/overlays/vignette_hard.png",
+    "assets/overlays/vignette_soft.png"
+  ],
+  "fonts": []
+}

@@ -1,0 +1,15 @@
+# Rendered outputs & scratch files
+output/
+dist/
+__pycache__/
+*.pyc
+.DS_Store
+*.mp4
+*.mov
+*.mkv
+*.webm
+*.log
+
+# Keep starter procedural SFX & overlays small and tracked
+# Ignore user-dropped heavy raw media
+assets/raw/

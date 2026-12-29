@@ -1,0 +1,58 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<scene title="FW Shake 04 - Whip Snap Y" width="1080" height="1200" exportWidth="1080" exportHeight="1200" bgcolor="#FF000000" totalTime="1000" fps="60" modifiedTime="1798562129413" amver="107" ffver="101" am="com.alightcreative.motion/5.0.0" amplatform="android">
+  <shape id="1" label="COPY EFFECTS - FW Shake 04 - Whip Snap Y" startTime="0" endTime="1000" fillType="color" s=".rect">
+    <transform>
+      <location value="540.000000,600.000000"/>
+    </transform>
+    <fillColor value="#FF2B303A"/>
+    <property name="size" type="vec2" value="1080.000000,1200.000000"/>
+    <effect id="com.alightcreative.effects.tile" locallyApplied="true">
+      <property name="scale" type="float" value="1.000000"/>
+      <property name="phase" type="float" value="0.000000"/>
+      <property name="mirror" type="bool" value="1"/>
+      <property name="vertoffs" type="bool" value="0"/>
+      <property name="angle" type="float" value="0.000000"/>
+    </effect>
+    <effect id="com.alightcreative.effects.oscillate3" locallyApplied="true">
+      <property name="direction" type="int" value="0"/>
+      <property name="angle" type="float" value="90.000000"/>
+      <property name="freq" type="float" value="5.800000"/>
+      <property name="mag" type="float">
+        <kf t="0.000000" v="260.000000" e="cubicBezier 0.08 0.92 0.18 1.0"/>
+        <kf t="0.400000" v="32.000000" e="cubicBezier 0.42 0.0 0.58 1.0"/>
+        <kf t="1.000000" v="0.000000"/>
+      </property>
+      <property name="type" type="int" value="0"/>
+      <property name="phase" type="float" value="0.250000"/>
+    </effect>
+    <effect id="com.alightcreative.effects.stretch2" locallyApplied="true">
+      <property name="scale" type="float">
+        <kf t="0.000000" v="1.320000" e="cubicBezier 0.08 0.92 0.18 1.0"/>
+        <kf t="0.300000" v="1.000000"/>
+      </property>
+      <property name="angle" type="float" value="90.000000"/>
+      <property name="contentOnly" type="bool" value="0"/>
+    </effect>
+    <effect id="com.alightcreative.effects.zoomblur3" locallyApplied="true">
+      <property name="centerPoint" type="vec2" value="0.500000,0.500000"/>
+      <property name="strength" type="float">
+        <kf t="0.000000" v="0.220000" e="cubicBezier 0.08 0.92 0.18 1.0"/>
+        <kf t="0.300000" v="0.000000"/>
+      </property>
+      <property name="adaptive" type="bool" value="1"/>
+    </effect>
+    <effect id="com.alightcreative.effects.motionblur4" locallyApplied="true">
+      <property name="tune" type="float" value="2.000000"/>
+      <property name="usePos" type="bool" value="1"/>
+      <property name="useScale" type="bool" value="1"/>
+      <property name="useAngle" type="bool" value="1"/>
+    </effect>
+  </shape>
+  <text id="2" label="Hint" startTime="0" endTime="1000" fillType="color" size="44.000000" font="googlefonts?name=Montserrat&amp;weight=800" wrapWidth="960" align="center">
+    <transform>
+      <location value="540.000000,600.000000"/>
+    </transform>
+    <fillColor value="#FFFFFFFF"/>
+    <content>Shake 04 - Whip Snap Y</content>
+  </text>
+</scene>

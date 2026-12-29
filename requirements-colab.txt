@@ -1,0 +1,13 @@
+# Heavy GPU/AI dependencies — install inside Google Colab only
+numpy>=1.26
+Pillow>=10.0
+lxml>=5.0
+opencv-python-headless>=4.9
+scipy>=1.12
+librosa>=0.10.2
+soundfile>=0.12
+tqdm>=4.66
+yt-dlp>=2024.12
+# Optional GPU enhancers (installed conditionally in notebook cells):
+# torch torchvision basicsr realesrgan
+# practical-rife (cloned from GitHub for optical-flow Twixtor / reverse time-remap)

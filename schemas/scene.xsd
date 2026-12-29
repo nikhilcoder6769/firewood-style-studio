@@ -1,0 +1,247 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  XSD schema for Alight Motion <scene> XML files.
+  Validates project/preset files (the user-facing format).
+
+  This is a permissive schema — it validates structure but allows
+  unknown attributes (forward-compat with future AM versions).
+-->
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema"
+           elementFormDefault="qualified">
+
+  <!-- Keyframe -->
+  <xs:complexType name="kf">
+    <xs:attribute name="t" type="xs:string" use="required"/>
+    <xs:attribute name="v" type="xs:string" use="required"/>
+    <xs:attribute name="e" type="xs:string"/>
+  </xs:complexType>
+
+  <!-- Property: either static value or animated keyframes -->
+  <xs:complexType name="property">
+    <xs:sequence>
+      <xs:element name="kf" type="kf" minOccurs="0" maxOccurs="unbounded"/>
+    </xs:sequence>
+    <xs:attribute name="name" type="xs:string" use="required"/>
+    <xs:attribute name="type" use="required">
+      <xs:simpleType>
+        <xs:restriction base="xs:string">
+          <xs:enumeration value="float"/>
+          <xs:enumeration value="int"/>
+          <xs:enumeration value="bool"/>
+          <xs:enumeration value="vec2"/>
+          <xs:enumeration value="vec3"/>
+          <xs:enumeration value="quat"/>
+          <xs:enumeration value="color"/>
+          <xs:enumeration value="size"/>
+          <xs:enumeration value="linear"/>
+          <xs:enumeration value="image/jpeg"/>
+          <xs:enumeration value="image/png"/>
+          <xs:enumeration value="video/mp4"/>
+          <xs:enumeration value="BRUSH"/>
+        </xs:restriction>
+      </xs:simpleType>
+    </xs:attribute>
+    <xs:attribute name="value" type="xs:string"/>
+  </xs:complexType>
+
+  <!-- Transform block -->
+  <xs:complexType name="transform">
+    <xs:sequence>
+      <xs:element name="location" minOccurs="0">
+        <xs:complexType>
+          <xs:sequence>
+            <xs:element name="kf" type="kf" minOccurs="0" maxOccurs="unbounded"/>
+          </xs:sequence>
+          <xs:attribute name="value" type="xs:string"/>
+          <xs:attribute name="type" type="xs:string"/>
+        </xs:complexType>
+      </xs:element>
+      <xs:element name="scale" minOccurs="0">
+        <xs:complexType>
+          <xs:sequence>
+            <xs:element name="kf" type="kf" minOccurs="0" maxOccurs="unbounded"/>
+          </xs:sequence>
+          <xs:attribute name="value" type="xs:string"/>
+          <xs:attribute name="type" type="xs:string"/>
+        </xs:complexType>
+      </xs:element>
+      <xs:element name="rotation" minOccurs="0">
+        <xs:complexType>
+          <xs:sequence>
+            <xs:element name="kf" type="kf" minOccurs="0" maxOccurs="unbounded"/>
+          </xs:sequence>
+          <xs:attribute name="value" type="xs:string"/>
+          <xs:attribute name="type" type="xs:string"/>
+        </xs:complexType>
+      </xs:element>
+      <xs:element name="anchor" minOccurs="0">
+        <xs:complexType>
+          <xs:attribute name="value" type="xs:string"/>
+        </xs:complexType>
+      </xs:element>
+      <xs:element name="opacity" minOccurs="0">
+        <xs:complexType>
+          <xs:sequence>
+            <xs:element name="kf" type="kf" minOccurs="0" maxOccurs="unbounded"/>
+          </xs:sequence>
+          <xs:attribute name="value" type="xs:string"/>
+          <xs:attribute name="type" type="xs:string"/>
+        </xs:complexType>
+      </xs:element>
+    </xs:sequence>
+  </xs:complexType>
+
+  <!-- Effect application -->
+  <xs:complexType name="effect">
+    <xs:sequence>
+      <xs:element name="property" type="property" minOccurs="0" maxOccurs="unbounded"/>
+    </xs:sequence>
+    <xs:attribute name="id" type="xs:string" use="required"/>
+    <xs:attribute name="locallyApplied" type="xs:boolean"/>
+  </xs:complexType>
+
+  <!-- Generic layer (shape, text, drawing, etc.) -->
+  <xs:complexType name="layer">
+    <xs:sequence>
+      <xs:element name="transform" type="transform" minOccurs="0"/>
+      <xs:element name="fillColor" minOccurs="0">
+        <xs:complexType>
+          <xs:attribute name="value" type="xs:string" use="required"/>
+        </xs:complexType>
+      </xs:element>
+      <xs:element name="fillImage" minOccurs="0">
+        <xs:complexType>
+          <xs:attribute name="value" type="xs:string" use="required"/>
+        </xs:complexType>
+      </xs:element>
+      <xs:element name="gradient" minOccurs="0">
+        <xs:complexType>
+          <xs:attribute name="type" use="required">
+            <xs:simpleType>
+              <xs:restriction base="xs:string">
+                <xs:enumeration value="linear"/>
+                <xs:enumeration value="radial"/>
+                <xs:enumeration value="sweep"/>
+              </xs:restriction>
+            </xs:simpleType>
+          </xs:attribute>
+          <xs:attribute name="startColor" type="xs:string" use="required"/>
+          <xs:attribute name="endColor" type="xs:string" use="required"/>
+          <xs:attribute name="start" type="xs:string" use="required"/>
+          <xs:attribute name="end" type="xs:string" use="required"/>
+        </xs:complexType>
+      </xs:element>
+      <xs:element name="content" minOccurs="0" type="xs:string"/>
+      <xs:element name="path" minOccurs="0">
+        <xs:complexType>
+          <xs:attribute name="d" type="xs:string" use="required"/>
+        </xs:complexType>
+      </xs:element>
+      <!-- property and effect can appear in any order, any number of times -->
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="property" type="property"/>
+        <xs:element name="effect" type="effect"/>
+        <xs:element name="blendMode">
+          <xs:complexType>
+            <xs:attribute name="value" type="xs:string" use="required"/>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="stroke">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="property" type="property" minOccurs="0" maxOccurs="unbounded"/>
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:sequence>
+    <xs:attribute name="id" type="xs:string" use="required"/>
+    <xs:attribute name="label" type="xs:string"/>
+    <xs:attribute name="startTime" type="xs:string" use="required"/>
+    <xs:attribute name="endTime" type="xs:string" use="required"/>
+    <xs:attribute name="fillType">
+      <xs:simpleType>
+        <xs:restriction base="xs:string">
+          <xs:enumeration value="color"/>
+          <xs:enumeration value="media"/>
+          <xs:enumeration value="gradient"/>
+        </xs:restriction>
+      </xs:simpleType>
+    </xs:attribute>
+    <xs:attribute name="s" type="xs:string"/>
+    <xs:attribute name="size" type="xs:string"/>
+    <xs:attribute name="font" type="xs:string"/>
+    <xs:attribute name="wrapWidth" type="xs:string"/>
+    <xs:attribute name="align">
+      <xs:simpleType>
+        <xs:restriction base="xs:string">
+          <xs:enumeration value="left"/>
+          <xs:enumeration value="center"/>
+          <xs:enumeration value="right"/>
+        </xs:restriction>
+      </xs:simpleType>
+    </xs:attribute>
+  </xs:complexType>
+
+  <!-- Root scene -->
+  <xs:element name="scene">
+    <xs:complexType>
+      <xs:sequence>
+        <!-- Media references -->
+        <xs:element name="media" minOccurs="0" maxOccurs="unbounded">
+          <xs:complexType>
+            <xs:attribute name="uri" type="xs:string" use="required"/>
+            <xs:attribute name="filename" type="xs:string"/>
+            <xs:attribute name="title" type="xs:string"/>
+            <xs:attribute name="type" type="xs:string"/>
+            <xs:attribute name="size" type="xs:string"/>
+            <xs:attribute name="sig" type="xs:string"/>
+            <xs:attribute name="infoUpdated" type="xs:string"/>
+          </xs:complexType>
+        </xs:element>
+
+        <!-- Timeline bookmarks -->
+        <xs:element name="bookmark" minOccurs="0" maxOccurs="unbounded">
+          <xs:complexType>
+            <xs:attribute name="t" type="xs:string" use="required"/>
+          </xs:complexType>
+        </xs:element>
+
+        <!-- Layers (any of these tags) -->
+        <xs:choice minOccurs="0" maxOccurs="unbounded">
+          <xs:element name="shape" type="layer"/>
+          <xs:element name="text" type="layer"/>
+          <xs:element name="drawing" type="layer"/>
+          <xs:element name="color" type="layer"/>
+          <xs:element name="group" type="layer"/>
+          <xs:element name="audio" type="layer"/>
+          <xs:element name="camera" type="layer"/>
+          <xs:element name="null" type="layer"/>
+        </xs:choice>
+      </xs:sequence>
+
+      <!-- Scene attributes -->
+      <xs:attribute name="title" type="xs:string"/>
+      <xs:attribute name="width" type="xs:string" use="required"/>
+      <xs:attribute name="height" type="xs:string" use="required"/>
+      <xs:attribute name="exportWidth" type="xs:string"/>
+      <xs:attribute name="exportHeight" type="xs:string"/>
+      <xs:attribute name="bgcolor" type="xs:string"/>
+      <xs:attribute name="totalTime" type="xs:string" use="required"/>
+      <xs:attribute name="fps" type="xs:string" use="required"/>
+      <xs:attribute name="modifiedTime" type="xs:string"/>
+      <xs:attribute name="amver" type="xs:string"/>
+      <xs:attribute name="ffver" type="xs:string"/>
+      <xs:attribute name="am" type="xs:string"/>
+      <xs:attribute name="amplatform">
+        <xs:simpleType>
+          <xs:restriction base="xs:string">
+            <xs:enumeration value="ios"/>
+            <xs:enumeration value="android"/>
+          </xs:restriction>
+        </xs:simpleType>
+      </xs:attribute>
+    </xs:complexType>
+  </xs:element>
+
+</xs:schema>

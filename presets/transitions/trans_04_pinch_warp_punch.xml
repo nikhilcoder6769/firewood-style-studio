@@ -1,0 +1,70 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<scene title="FW Trans 04 - Pinch Warp Punch" width="1080" height="1200" exportWidth="1080" exportHeight="1200" bgcolor="#FF000000" totalTime="1200" fps="60" modifiedTime="1798562129478" amver="107" ffver="101" am="com.alightcreative.motion/5.0.0" amplatform="android">
+  <shape id="1" label="COPY EFFECTS - FW Trans 04 - Pinch Warp Punch" startTime="0" endTime="1200" fillType="color" s=".rect">
+    <transform>
+      <location value="540.000000,600.000000"/>
+      <scale>
+        <kf t="0.000000" v="1.140000,1.140000" e="cubicBezier 0.08 0.92 0.18 1.0"/>
+        <kf t="0.450000" v="1.000000,1.000000"/>
+      </scale>
+    </transform>
+    <fillColor value="#FF292E3A"/>
+    <property name="size" type="vec2" value="1080.000000,1200.000000"/>
+    <effect id="com.alightcreative.effects.tile" locallyApplied="true">
+      <property name="scale" type="float" value="1.000000"/>
+      <property name="phase" type="float" value="0.000000"/>
+      <property name="mirror" type="bool" value="1"/>
+      <property name="vertoffs" type="bool" value="0"/>
+      <property name="angle" type="float" value="0.000000"/>
+    </effect>
+    <effect id="com.alightcreative.effects.pinchbulge2" locallyApplied="true">
+      <property name="centerPoint" type="vec2" value="0.500000,0.500000"/>
+      <property name="strength" type="float">
+        <kf t="0.000000" v="-0.880000" e="cubicBezier 0.08 0.92 0.18 1.0"/>
+        <kf t="0.420000" v="0.000000" e="cubicBezier 0.42 0.0 0.58 1.0"/>
+        <kf t="0.620000" v="0.000000" e="cubicBezier 0.82 0.0 0.92 0.08"/>
+        <kf t="1.000000" v="0.880000"/>
+      </property>
+      <property name="radius" type="float" value="0.950000"/>
+    </effect>
+    <effect id="com.alightcreative.effects.turbulentdisplace3" locallyApplied="true">
+      <property name="intensity" type="float">
+        <kf t="0.000000" v="0.280000" e="cubicBezier 0.08 0.92 0.18 1.0"/>
+        <kf t="0.350000" v="0.000000" e="cubicBezier 0.42 0.0 0.58 1.0"/>
+        <kf t="0.700000" v="0.000000" e="cubicBezier 0.82 0.0 0.92 0.08"/>
+        <kf t="1.000000" v="0.280000"/>
+      </property>
+      <property name="evolution" type="float" value="0.500000"/>
+      <property name="direction" type="int" value="4"/>
+      <property name="scale" type="float" value="1.600000"/>
+      <property name="stretch" type="vec2" value="1.000000,1.000000"/>
+      <property name="seed" type="float" value="0.330000"/>
+      <property name="singleAxis" type="bool" value="0"/>
+      <property name="screenSpace" type="bool" value="0"/>
+      <property name="octaves" type="int" value="4"/>
+      <property name="offs" type="float" value="0.000000"/>
+    </effect>
+    <effect id="com.alightcreative.effects.rgbsep" locallyApplied="true">
+      <property name="strength" type="float">
+        <kf t="0.000000" v="0.180000" e="cubicBezier 0.08 0.92 0.18 1.0"/>
+        <kf t="0.320000" v="0.000000"/>
+      </property>
+      <property name="angle" type="float" value="45.000000"/>
+      <property name="centerChannel" type="int" value="1"/>
+      <property name="mode" type="int" value="2"/>
+    </effect>
+    <effect id="com.alightcreative.effects.motionblur4" locallyApplied="true">
+      <property name="tune" type="float" value="2.000000"/>
+      <property name="usePos" type="bool" value="1"/>
+      <property name="useScale" type="bool" value="1"/>
+      <property name="useAngle" type="bool" value="1"/>
+    </effect>
+  </shape>
+  <text id="2" label="Label" startTime="0" endTime="1200" fillType="color" size="42.000000" font="googlefonts?name=Montserrat&amp;weight=800" wrapWidth="960" align="center">
+    <transform>
+      <location value="540.000000,1020.000000"/>
+    </transform>
+    <fillColor value="#FFFFFFFF"/>
+    <content>Trans 04 - Pinch Warp Punch</content>
+  </text>
+</scene>

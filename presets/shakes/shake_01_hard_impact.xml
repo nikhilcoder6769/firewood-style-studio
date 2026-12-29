@@ -1,0 +1,65 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<scene title="FW Shake 01 - Hard Impact" width="1080" height="1200" exportWidth="1080" exportHeight="1200" bgcolor="#FF000000" totalTime="1000" fps="60" modifiedTime="1798562129396" amver="107" ffver="101" am="com.alightcreative.motion/5.0.0" amplatform="android">
+  <shape id="1" label="COPY EFFECTS - FW Shake 01 - Hard Impact" startTime="0" endTime="1000" fillType="color" s=".rect">
+    <transform>
+      <location value="540.000000,600.000000"/>
+    </transform>
+    <fillColor value="#FF2B303A"/>
+    <property name="size" type="vec2" value="1080.000000,1200.000000"/>
+    <effect id="com.alightcreative.effects.tile" locallyApplied="true">
+      <property name="scale" type="float" value="1.000000"/>
+      <property name="phase" type="float" value="0.000000"/>
+      <property name="mirror" type="bool" value="1"/>
+      <property name="vertoffs" type="bool" value="0"/>
+      <property name="angle" type="float" value="0.000000"/>
+    </effect>
+    <effect id="com.alightcreative.effects.oscillate3" locallyApplied="true">
+      <property name="direction" type="int" value="0"/>
+      <property name="angle" type="float" value="45.000000"/>
+      <property name="freq" type="float" value="7.500000"/>
+      <property name="mag" type="float">
+        <kf t="0.000000" v="210.000000" e="cubicBezier 0.08 0.92 0.18 1.0"/>
+        <kf t="0.320000" v="42.000000" e="cubicBezier 0.42 0.0 0.58 1.0"/>
+        <kf t="1.000000" v="0.000000"/>
+      </property>
+      <property name="type" type="int" value="0"/>
+      <property name="phase" type="float" value="0.000000"/>
+    </effect>
+    <effect id="com.alightcreative.effects.swing2" locallyApplied="true">
+      <property name="freq" type="float" value="3.200000"/>
+      <property name="a1" type="float">
+        <kf t="0.000000" v="-6.500000" e="cubicBezier 0.08 0.92 0.18 1.0"/>
+        <kf t="0.550000" v="-0.800000" e="cubicBezier 0.42 0.0 0.58 1.0"/>
+        <kf t="1.000000" v="0.000000"/>
+      </property>
+      <property name="a2" type="float">
+        <kf t="0.000000" v="6.500000" e="cubicBezier 0.08 0.92 0.18 1.0"/>
+        <kf t="0.550000" v="0.800000" e="cubicBezier 0.42 0.0 0.58 1.0"/>
+        <kf t="1.000000" v="0.000000"/>
+      </property>
+      <property name="phase" type="float" value="0.000000"/>
+      <property name="type" type="int" value="0"/>
+    </effect>
+    <effect id="com.alightcreative.effects.exposure" locallyApplied="true">
+      <property name="exposure" type="float">
+        <kf t="0.000000" v="1.150000" e="cubicBezier 0.08 0.92 0.18 1.0"/>
+        <kf t="0.280000" v="0.000000"/>
+      </property>
+      <property name="gamma" type="float" value="1.000000"/>
+      <property name="offset" type="float" value="0.000000"/>
+    </effect>
+    <effect id="com.alightcreative.effects.motionblur4" locallyApplied="true">
+      <property name="tune" type="float" value="2.000000"/>
+      <property name="usePos" type="bool" value="1"/>
+      <property name="useScale" type="bool" value="1"/>
+      <property name="useAngle" type="bool" value="1"/>
+    </effect>
+  </shape>
+  <text id="2" label="Hint" startTime="0" endTime="1000" fillType="color" size="44.000000" font="googlefonts?name=Montserrat&amp;weight=800" wrapWidth="960" align="center">
+    <transform>
+      <location value="540.000000,600.000000"/>
+    </transform>
+    <fillColor value="#FFFFFFFF"/>
+    <content>Shake 01 - Hard Impact</content>
+  </text>
+</scene>

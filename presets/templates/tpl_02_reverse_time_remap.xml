@@ -1,0 +1,36 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<scene title="FW Template 02 - Reverse Time Remap" width="1080" height="1200" exportWidth="1080" exportHeight="1200" bgcolor="#FF000000" totalTime="4000" fps="60" modifiedTime="1798562129650" amver="108" ffver="101" am="com.alightcreative.motion/5.0.0" amplatform="android">
+  <shape id="1" label="REPLACE WITH SLOW-MO CLIP" startTime="0" endTime="4000" fillType="color" s=".rect">
+    <transform>
+      <location value="540.000000,600.000000"/>
+    </transform>
+    <fillColor value="#FF202B3A"/>
+    <property name="size" type="vec2" value="1080.000000,1200.000000"/>
+    <property name="speed" type="float">
+      <kf t="0.000000" v="2.800000" e="cubicBezier 0.08 0.92 0.18 1.0"/>
+      <kf t="0.250000" v="0.220000" e="cubicBezier 0.42 0.0 0.58 1.0"/>
+      <kf t="0.700000" v="0.180000" e="cubicBezier 0.82 0.0 0.92 0.08"/>
+      <kf t="1.000000" v="3.200000"/>
+    </property>
+    <effect id="com.alightcreative.effects.tile" locallyApplied="true">
+      <property name="scale" type="float" value="1.000000"/>
+      <property name="phase" type="float" value="0.000000"/>
+      <property name="mirror" type="bool" value="1"/>
+      <property name="vertoffs" type="bool" value="0"/>
+      <property name="angle" type="float" value="0.000000"/>
+    </effect>
+    <effect id="com.alightcreative.effects.motionblur4" locallyApplied="true">
+      <property name="tune" type="float" value="2.000000"/>
+      <property name="usePos" type="bool" value="1"/>
+      <property name="useScale" type="bool" value="1"/>
+      <property name="useAngle" type="bool" value="1"/>
+    </effect>
+  </shape>
+  <text id="2" label="Note" startTime="0" endTime="4000" fillType="color" size="34.000000" font="googlefonts?name=Montserrat&amp;weight=800" wrapWidth="960" align="center">
+    <transform>
+      <location value="540.000000,1060.000000"/>
+    </transform>
+    <fillColor value="#FFFFFFFF"/>
+    <content>SPEED MAP: FAST -&gt; ULTRA SLOW -&gt; FAST</content>
+  </text>
+</scene>

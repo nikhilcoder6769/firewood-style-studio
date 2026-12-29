@@ -1,0 +1,52 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<scene title="FW CC 03 - Glow Anime 4K" width="1080" height="1200" exportWidth="1080" exportHeight="1200" bgcolor="#FF000000" totalTime="5000" fps="60" modifiedTime="1798562129529" amver="107" ffver="101" am="com.alightcreative.motion/5.0.0" amplatform="android">
+  <shape id="1" label="REPLACE THIS WITH YOUR CLIP" startTime="0" endTime="5000" fillType="color" s=".rect">
+    <transform>
+      <location value="540.000000,600.000000"/>
+    </transform>
+    <fillColor value="#FF3A4455"/>
+    <property name="size" type="vec2" value="1080.000000,1200.000000"/>
+  </shape>
+  <shape id="2" label="CC LAYER - FW CC 03 - Glow Anime 4K" startTime="0" endTime="5000" fillType="color" s=".rect">
+    <transform>
+      <location value="540.000000,600.000000"/>
+    </transform>
+    <fillColor value="#FFFFFFFF"/>
+    <property name="size" type="vec2" value="1080.000000,1200.000000"/>
+    <effect id="com.alightcreative.effects.lift" locallyApplied="true">
+      <property name="fill" type="float" value="0.000000"/>
+    </effect>
+    <effect id="com.alightcreative.effects.brightcont2" locallyApplied="true">
+      <property name="brightness" type="float" value="0.020000"/>
+      <property name="contrast" type="float" value="0.220000"/>
+    </effect>
+    <effect id="com.alightcreative.effects.satvib" locallyApplied="true">
+      <property name="saturation" type="float" value="0.220000"/>
+      <property name="vib" type="float" value="1.420000"/>
+    </effect>
+    <effect id="com.alightcreative.effects.unsharpmask" locallyApplied="true">
+      <property name="strength" type="float" value="0.025000"/>
+      <property name="amount" type="float" value="0.780000"/>
+      <property name="threshold" type="float" value="0.150000"/>
+      <property name="showMask" type="bool" value="0"/>
+    </effect>
+    <effect id="com.alightcreative.effects.softglow" locallyApplied="true">
+      <property name="strength" type="float" value="0.180000"/>
+      <property name="brightness" type="float" value="1.080000"/>
+      <property name="contrast" type="float" value="0.280000"/>
+      <property name="highlights" type="float" value="0.550000"/>
+      <property name="color" type="color" value="#FFB8DCFF"/>
+      <property name="blend" type="float" value="0.300000"/>
+      <property name="alpha" type="float" value="0.580000"/>
+    </effect>
+    <effect id="com.alightcreative.effects.vignette" locallyApplied="true">
+      <property name="scale" type="float" value="0.960000"/>
+      <property name="roundness" type="float" value="1.600000"/>
+      <property name="feather" type="float" value="0.600000"/>
+      <property name="strength" type="float" value="0.450000"/>
+      <property name="tint" type="float" value="0.100000"/>
+      <property name="overlaycolor" type="color" value="#FF000000"/>
+      <property name="punchout" type="bool" value="0"/>
+    </effect>
+  </shape>
+</scene>

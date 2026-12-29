@@ -1,0 +1,50 @@
+name: Build & Validate Preset Pack
+
+on:
+  push:
+    branches: [ main ]
+    tags: [ 'v*' ]
+  pull_request:
+    branches: [ main ]
+  workflow_dispatch:
+
+jobs:
+  validate-and-package:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install lightweight dependencies
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          pip install -q -r requirements-phone.txt
+
+      - name: Regenerate & strictly validate all Alight Motion XML presets
+        run: |
+          python3 scripts/generate_am_presets.py
+          python3 scripts/validate_presets.py
+
+      - name: Generate 3D .cube LUTs & starter SFX/overlays
+        run: |
+          python3 scripts/generate_luts.py
+          python3 scripts/organize_assets.py --generate-starter-pack
+
+      - name: Bundle distributable preset pack ZIP
+        run: |
+          mkdir -p dist
+          zip -r dist/firewood-style-preset-pack.zip presets/ assets/manifest.json assets/sfx/*.wav assets/overlays/*.png
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: firewood-style-preset-pack
+          path: dist/firewood-style-preset-pack.zip
+
+      - name: Publish GitHub Release on version tags
+        if: startsWith(github.ref, 'refs/tags/v')
+        uses: softprops/action-gh-release@v2
+        with:
+          files: dist/firewood-style-preset-pack.zip

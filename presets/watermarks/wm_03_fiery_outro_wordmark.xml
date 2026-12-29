@@ -1,0 +1,50 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<scene title="FW Watermark 03 - Fiery Outro Wordmark" width="1080" height="1200" exportWidth="1080" exportHeight="1200" bgcolor="#FF000000" totalTime="3000" fps="60" modifiedTime="1798562129561" amver="107" ffver="101" am="com.alightcreative.motion/5.0.0" amplatform="android">
+  <text id="1" label="Credit Subtitle" startTime="0" endTime="3000" fillType="color" size="34.000000" font="googlefonts?name=Poppins&amp;weight=600" wrapWidth="960" align="center">
+    <transform>
+      <location value="540.000000,520.000000"/>
+      <opacity>
+        <kf t="0.000000" v="0.0" e="cubicBezier 0.08 0.92 0.18 1.0"/>
+        <kf t="0.220000" v="0.90" e="cubicBezier 0.42 0.0 0.58 1.0"/>
+        <kf t="0.720000" v="0.90" e="cubicBezier 0.42 0.0 0.58 1.0"/>
+        <kf t="1.000000" v="0.0"/>
+      </opacity>
+    </transform>
+    <fillColor value="#E6FFFFFF"/>
+    <content>Edited By</content>
+  </text>
+  <text id="2" label="Main Wordmark" startTime="0" endTime="3000" fillType="color" size="84.000000" font="googlefonts?name=Cinzel&amp;weight=700" wrapWidth="960" align="center">
+    <transform>
+      <location value="540.000000,610.000000"/>
+      <scale>
+        <kf t="0.000000" v="0.92,0.92" e="cubicBezier 0.08 0.92 0.18 1.0"/>
+        <kf t="0.250000" v="1.0,1.0" e="linear"/>
+        <kf t="1.000000" v="1.08,1.08"/>
+      </scale>
+      <opacity>
+        <kf t="0.000000" v="0.0" e="cubicBezier 0.08 0.92 0.18 1.0"/>
+        <kf t="0.200000" v="1.0" e="cubicBezier 0.42 0.0 0.58 1.0"/>
+        <kf t="0.700000" v="1.0" e="cubicBezier 0.42 0.0 0.58 1.0"/>
+        <kf t="1.000000" v="0.0"/>
+      </opacity>
+    </transform>
+    <fillColor value="#FFFF6A1A"/>
+    <content>Y O U R   N A M E</content>
+    <effect id="com.alightcreative.glow" locallyApplied="true">
+      <property name="radius" type="float" value="95.000000"/>
+      <property name="alpha" type="float" value="0.920000"/>
+      <property name="hardness" type="float" value="0.420000"/>
+      <property name="color" type="color" value="#FFFF4500"/>
+      <property name="blendMode" type="int" value="2"/>
+    </effect>
+    <effect id="com.alightcreative.effects.textprogress" locallyApplied="true">
+      <property name="start" type="float" value="0.000000"/>
+      <property name="end" type="float">
+        <kf t="0.000000" v="0.000000" e="cubicBezier 0.08 0.92 0.18 1.0"/>
+        <kf t="0.350000" v="1.000000"/>
+      </property>
+      <property name="cursor" type="int" value="0"/>
+      <property name="blink" type="bool" value="0"/>
+    </effect>
+  </text>
+</scene>

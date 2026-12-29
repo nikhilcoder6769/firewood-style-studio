@@ -1,0 +1,6 @@
+# Lightweight dependencies already available on Termux / Android phone
+# Zero heavy ML/CV packages needed locally!
+numpy
+Pillow
+lxml
+requests

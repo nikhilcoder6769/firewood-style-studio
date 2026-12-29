@@ -1,0 +1,60 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<scene title="FW Shake 05 - Micro Glitch" width="1080" height="1200" exportWidth="1080" exportHeight="1200" bgcolor="#FF000000" totalTime="900" fps="60" modifiedTime="1798562129426" amver="107" ffver="101" am="com.alightcreative.motion/5.0.0" amplatform="android">
+  <shape id="1" label="COPY EFFECTS - FW Shake 05 - Micro Glitch" startTime="0" endTime="900" fillType="color" s=".rect">
+    <transform>
+      <location value="540.000000,600.000000"/>
+    </transform>
+    <fillColor value="#FF2B303A"/>
+    <property name="size" type="vec2" value="1080.000000,1200.000000"/>
+    <effect id="com.alightcreative.effects.tile" locallyApplied="true">
+      <property name="scale" type="float" value="1.000000"/>
+      <property name="phase" type="float" value="0.000000"/>
+      <property name="mirror" type="bool" value="1"/>
+      <property name="vertoffs" type="bool" value="0"/>
+      <property name="angle" type="float" value="0.000000"/>
+    </effect>
+    <effect id="com.alightcreative.effects.shake2" locallyApplied="true">
+      <property name="mag" type="float">
+        <kf t="0.000000" v="120.000000" e="linear"/>
+        <kf t="0.180000" v="180.000000" e="cubicBezier 0.08 0.92 0.18 1.0"/>
+        <kf t="0.550000" v="25.000000" e="cubicBezier 0.42 0.0 0.58 1.0"/>
+        <kf t="1.000000" v="0.000000"/>
+      </property>
+      <property name="freq" type="float" value="18.000000"/>
+      <property name="evolution" type="float">
+        <kf t="0.000000" v="0.000000" e="linear"/>
+        <kf t="1.000000" v="4.500000"/>
+      </property>
+      <property name="seed" type="float" value="2.110000"/>
+      <property name="angle" type="float" value="0.000000"/>
+      <property name="slack" type="float" value="0.100000"/>
+      <property name="zshake" type="float" value="0.000000"/>
+    </effect>
+    <effect id="com.alightcreative.effects.rgbsep" locallyApplied="true">
+      <property name="strength" type="float">
+        <kf t="0.000000" v="0.220000" e="cubicBezier 0.08 0.92 0.18 1.0"/>
+        <kf t="0.450000" v="0.015000" e="cubicBezier 0.42 0.0 0.58 1.0"/>
+        <kf t="1.000000" v="0.000000"/>
+      </property>
+      <property name="angle" type="float" value="0.000000"/>
+      <property name="centerChannel" type="int" value="1"/>
+      <property name="mode" type="int" value="2"/>
+    </effect>
+    <effect id="com.alightcreative.effects.flicker" locallyApplied="true">
+      <property name="freq" type="float" value="14.000000"/>
+      <property name="mag" type="float">
+        <kf t="0.000000" v="0.550000" e="cubicBezier 0.08 0.92 0.18 1.0"/>
+        <kf t="0.400000" v="0.000000"/>
+      </property>
+      <property name="seed" type="float" value="0.500000"/>
+      <property name="basis" type="int" value="0"/>
+    </effect>
+  </shape>
+  <text id="2" label="Hint" startTime="0" endTime="900" fillType="color" size="44.000000" font="googlefonts?name=Montserrat&amp;weight=800" wrapWidth="960" align="center">
+    <transform>
+      <location value="540.000000,600.000000"/>
+    </transform>
+    <fillColor value="#FFFFFFFF"/>
+    <content>Shake 05 - Micro Glitch</content>
+  </text>
+</scene>
