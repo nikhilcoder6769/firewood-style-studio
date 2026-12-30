@@ -96,6 +96,33 @@ def grade_cold_cyber(rgb: np.ndarray) -> np.ndarray:
     return x
 
 
+def grade_fictic_glossy_cool(rgb: np.ndarray) -> np.ndarray:
+    """Matched to FicTic Editz zicWOE9dorY (lum=81.1, std=75.4, crisp white speculars)."""
+    x = _exposure_gamma_offset(rgb, exposure=0.06, gamma=0.90, offset=-0.025)
+    x = _apply_s_curve(x, contrast=0.52)
+    x = _balance(x, low=(-0.03, 0.005, 0.045), mid=(-0.01, 0.0, 0.02), high=(0.005, 0.01, 0.025))
+    x = _saturation(x, sat=0.14, vib=1.30)
+    return x
+
+
+def grade_fictic_metallic_silver(rgb: np.ndarray) -> np.ndarray:
+    """Matched to FicTic Editz 88IAPKTMJAM (sat=0.14, std=73.7 — crisp chrome silver)."""
+    x = _exposure_gamma_offset(rgb, exposure=0.08, gamma=0.86, offset=-0.032)
+    x = _saturation(x, sat=-0.78, vib=0.75)
+    x = _apply_s_curve(x, contrast=0.58)
+    x = _balance(x, low=(-0.01, 0.0, 0.02), mid=(0.0, 0.005, 0.015), high=(0.01, 0.015, 0.025))
+    return x
+
+
+def grade_hybrid_fw_ft(rgb: np.ndarray) -> np.ndarray:
+    """Hybrid FireWood crushed blacks + FicTic glossy crisp highlights."""
+    x = _exposure_gamma_offset(rgb, exposure=-0.04, gamma=0.86, offset=-0.040)
+    x = _apply_s_curve(x, contrast=0.56)
+    x = _balance(x, low=(-0.025, 0.0, 0.035), mid=(0.01, 0.0, 0.01), high=(0.025, 0.012, 0.005))
+    x = _saturation(x, sat=0.12, vib=1.34)
+    return x
+
+
 def write_cube(path: Path, title: str, fn, size: int = 33) -> None:
     vals = np.linspace(0.0, 1.0, size, dtype=np.float32)
     # Standard .cube order: R varies fastest, then G, then B
@@ -123,6 +150,9 @@ def main() -> None:
         ("cc_04_moody_bw_aura.cube", "Moody BW Aura", grade_moody_bw),
         ("cc_05_nostalgia_warm_film.cube", "Nostalgia Warm Film", grade_nostalgia_warm),
         ("cc_06_cold_cyber_night.cube", "Cold Cyber Night", grade_cold_cyber),
+        ("cc_07_fictic_glossy_cool_4k.cube", "FicTic Glossy Cool 4K", grade_fictic_glossy_cool),
+        ("cc_08_fictic_metallic_silver.cube", "FicTic Metallic Silver", grade_fictic_metallic_silver),
+        ("cc_09_hybrid_firewood_x_fictic.cube", "Hybrid FireWood x FicTic HDR", grade_hybrid_fw_ft),
     ]
     for fname, title, fn in luts:
         out = LUT_DIR / fname

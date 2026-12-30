@@ -1,0 +1,70 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<scene title="FT Trans 03 - Comic Halftone Pop" width="1080" height="1200" exportWidth="1080" exportHeight="1200" bgcolor="#FF000000" totalTime="1200" fps="60" modifiedTime="1798604230659" amver="107" ffver="101" am="com.alightcreative.motion/5.0.0" amplatform="android">
+  <shape id="1" label="COPY EFFECTS - Comic Halftone Pop" startTime="0" endTime="1200" fillType="color" s=".rect">
+    <transform>
+      <location value="540.000000,600.000000"/>
+      <scale>
+        <kf t="0.000000" v="0.88,0.88" e="cubicBezier 0.175 0.885 0.32 1.275"/>
+        <kf t="0.400000" v="1.0,1.0"/>
+      </scale>
+    </transform>
+    <fillColor value="#FF252A36"/>
+    <property name="size" type="vec2" value="1080.000000,1200.000000"/>
+    <effect id="com.alightcreative.effects.tile" locallyApplied="true">
+      <property name="scale" type="float" value="1.000000"/>
+      <property name="phase" type="float" value="0.000000"/>
+      <property name="mirror" type="bool" value="1"/>
+      <property name="vertoffs" type="bool" value="0"/>
+      <property name="angle" type="float" value="0.000000"/>
+    </effect>
+    <effect id="com.alightcreative.effects.halftonedots" locallyApplied="true">
+      <property name="amount" type="float" value="130.000000"/>
+      <property name="strength" type="float">
+        <kf t="0.000000" v="0.420000" e="cubicBezier 0.08 0.92 0.18 1.0"/>
+        <kf t="0.500000" v="0.140000" e="cubicBezier 0.42 0.0 0.58 1.0"/>
+        <kf t="1.000000" v="0.000000"/>
+      </property>
+      <property name="angle" type="float" value="45.000000"/>
+      <property name="phase" type="float" value="0.500000"/>
+    </effect>
+    <effect id="com.alightcreative.effects.edgeglow" locallyApplied="true">
+      <property name="smoothing" type="float" value="3.000000"/>
+      <property name="threshold" type="float" value="0.620000"/>
+      <property name="invert" type="bool" value="0"/>
+      <property name="strength" type="float" value="0.140000"/>
+      <property name="spread" type="float" value="1.450000"/>
+      <property name="fillColor" type="color" value="#FFFFFFFF"/>
+      <property name="blend" type="float" value="0.220000"/>
+    </effect>
+    <effect id="com.alightcreative.effects.wavewarp2" locallyApplied="true">
+      <property name="phase" type="float">
+        <kf t="0.000000" v="0.000000" e="linear"/>
+        <kf t="1.000000" v="2.500000"/>
+      </property>
+      <property name="a1d" type="float" value="0.000000"/>
+      <property name="m1" type="float" value="24.000000"/>
+      <property name="m2" type="float">
+        <kf t="0.000000" v="14.000000" e="cubicBezier 0.08 0.92 0.18 1.0"/>
+        <kf t="0.450000" v="0.000000"/>
+      </property>
+      <property name="a2d" type="float" value="90.000000"/>
+      <property name="damping" type="float" value="0.000000"/>
+      <property name="dampingSpace" type="float" value="0.000000"/>
+      <property name="dampingOrigin" type="float" value="0.500000"/>
+      <property name="screenSpace" type="bool" value="0"/>
+    </effect>
+    <effect id="com.alightcreative.effects.motionblur4" locallyApplied="true">
+      <property name="tune" type="float" value="1.800000"/>
+      <property name="usePos" type="bool" value="1"/>
+      <property name="useScale" type="bool" value="1"/>
+      <property name="useAngle" type="bool" value="1"/>
+    </effect>
+  </shape>
+  <text id="2" label="Label" startTime="0" endTime="1200" fillType="color" size="42.000000" font="googlefonts?name=Montserrat&amp;weight=800" wrapWidth="960" align="center">
+    <transform>
+      <location value="540.000000,1020.000000"/>
+    </transform>
+    <fillColor value="#FFFACC15"/>
+    <content>COMIC HALFTONE POP</content>
+  </text>
+</scene>

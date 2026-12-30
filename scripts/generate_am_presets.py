@@ -188,11 +188,11 @@ def add_rect(
         fillType="color",
         s=".rect",
     )
-    if blend:
-        etree.SubElement(sh, "blendMode", value=blend)
     add_transform(sh, loc=loc if loc is not None else center, scale=scale, rotation=rotation, opacity=opacity)
     etree.SubElement(sh, "fillColor", value=fill_color)
     add_prop(sh, "size", "vec2", value=f"{width:.6f},{height:.6f}")
+    if blend:
+        etree.SubElement(sh, "blendMode", value=blend)
     return sh
 
 
@@ -227,12 +227,12 @@ def add_text(
         wrapWidth=str(wrap_width),
         align=align,
     )
-    if blend:
-        etree.SubElement(tx, "blendMode", value=blend)
     add_transform(tx, loc=loc if loc is not None else center, scale=scale, opacity=opacity)
     etree.SubElement(tx, "fillColor", value=color)
     content = etree.SubElement(tx, "content")
     content.text = text
+    if blend:
+        etree.SubElement(tx, "blendMode", value=blend)
     return tx
 
 

@@ -1,0 +1,73 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<scene title="FT CC 01 - Glossy Cool 4K" width="1080" height="1200" exportWidth="1080" exportHeight="1200" bgcolor="#FF000000" totalTime="5000" fps="60" modifiedTime="1798604230664" amver="107" ffver="101" am="com.alightcreative.motion/5.0.0" amplatform="android">
+  <shape id="1" label="REPLACE THIS WITH YOUR CLIP" startTime="0" endTime="5000" fillType="color" s=".rect">
+    <transform>
+      <location value="540.000000,600.000000"/>
+    </transform>
+    <fillColor value="#FF3A4455"/>
+    <property name="size" type="vec2" value="1080.000000,1200.000000"/>
+  </shape>
+  <shape id="2" label="CC LAYER - FT CC 01 - Glossy Cool 4K" startTime="0" endTime="5000" fillType="color" s=".rect">
+    <transform>
+      <location value="540.000000,600.000000"/>
+    </transform>
+    <fillColor value="#FFFFFFFF"/>
+    <property name="size" type="vec2" value="1080.000000,1200.000000"/>
+    <effect id="com.alightcreative.effects.lift" locallyApplied="true">
+      <property name="fill" type="float" value="0.000000"/>
+    </effect>
+    <effect id="com.alightcreative.effects.exposure" locallyApplied="true">
+      <property name="exposure" type="float" value="0.060000"/>
+      <property name="gamma" type="float" value="0.900000"/>
+      <property name="offset" type="float" value="-0.025000"/>
+    </effect>
+    <effect id="com.alightcreative.effects.brightcont2" locallyApplied="true">
+      <property name="brightness" type="float" value="0.010000"/>
+      <property name="contrast" type="float" value="0.260000"/>
+    </effect>
+    <effect id="com.alightcreative.effects.satvib" locallyApplied="true">
+      <property name="saturation" type="float" value="0.140000"/>
+      <property name="vib" type="float" value="1.300000"/>
+    </effect>
+    <effect id="com.alightcreative.effects.colorbalance" locallyApplied="true">
+      <property name="crLow" type="float" value="-0.060000"/>
+      <property name="mgLow" type="float" value="0.010000"/>
+      <property name="ybLow" type="float" value="0.080000"/>
+      <property name="crMid" type="float" value="-0.020000"/>
+      <property name="mgMid" type="float" value="0.000000"/>
+      <property name="ybMid" type="float" value="0.040000"/>
+      <property name="crHigh" type="float" value="0.010000"/>
+      <property name="mgHigh" type="float" value="0.010000"/>
+      <property name="ybHigh" type="float" value="0.050000"/>
+      <property name="fixLum" type="bool" value="1"/>
+    </effect>
+    <effect id="com.alightcreative.effects.unsharpmask" locallyApplied="true">
+      <property name="strength" type="float" value="0.022000"/>
+      <property name="amount" type="float" value="0.820000"/>
+      <property name="threshold" type="float" value="0.140000"/>
+      <property name="showMask" type="bool" value="0"/>
+    </effect>
+    <effect id="com.alightcreative.effects.sharpen" locallyApplied="true">
+      <property name="strength" type="float" value="0.580000"/>
+      <property name="radius" type="float" value="1.050000"/>
+    </effect>
+    <effect id="com.alightcreative.effects.lightglow" locallyApplied="true">
+      <property name="strength" type="float" value="0.240000"/>
+      <property name="threshold" type="float" value="0.660000"/>
+      <property name="intensity" type="float" value="0.950000"/>
+      <property name="color" type="color" value="#FFEBF4FF"/>
+      <property name="blend" type="float" value="0.380000"/>
+      <property name="halo" type="float" value="0.120000"/>
+      <property name="alpha" type="float" value="0.480000"/>
+    </effect>
+    <effect id="com.alightcreative.effects.vignette" locallyApplied="true">
+      <property name="scale" type="float" value="0.960000"/>
+      <property name="roundness" type="float" value="1.500000"/>
+      <property name="feather" type="float" value="0.550000"/>
+      <property name="strength" type="float" value="0.580000"/>
+      <property name="tint" type="float" value="0.140000"/>
+      <property name="overlaycolor" type="color" value="#FF04060A"/>
+      <property name="punchout" type="bool" value="0"/>
+    </effect>
+  </shape>
+</scene>

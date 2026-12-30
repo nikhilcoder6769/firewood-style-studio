@@ -1,0 +1,41 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<scene title="FT Trans 04 - 3D Space Starfield Wipe" width="1080" height="1200" exportWidth="1080" exportHeight="1200" bgcolor="#FF000000" totalTime="1800" fps="60" modifiedTime="1798604230662" amver="107" ffver="101" am="com.alightcreative.motion/5.0.0" amplatform="android">
+  <shape id="1" label="3D SPACE PARTICLES (SCREEN BLEND)" startTime="0" endTime="1800" fillType="color" s=".rect">
+    <transform>
+      <location value="540.000000,600.000000"/>
+    </transform>
+    <fillColor value="#FF000000"/>
+    <property name="size" type="vec2" value="1080.000000,1200.000000"/>
+    <blendMode value="screen"/>
+    <effect id="com.alightcreative.effects.starfield3" locallyApplied="true">
+      <property name="offset" type="vec2">
+        <kf t="0.000000" v="0.000000,0.000000" e="linear"/>
+        <kf t="1.000000" v="0.000000,1.800000"/>
+      </property>
+      <property name="zoom" type="float">
+        <kf t="0.000000" v="0.220000" e="cubicBezier 0.08 0.92 0.18 1.0"/>
+        <kf t="1.000000" v="0.880000"/>
+      </property>
+      <property name="brightness" type="float" value="0.003800"/>
+      <property name="darkmatter" type="float" value="0.280000"/>
+    </effect>
+    <effect id="com.alightcreative.effects.wipe2" locallyApplied="true">
+      <property name="start" type="float" value="0.000000"/>
+      <property name="end" type="float">
+        <kf t="0.000000" v="0.0" e="cubicBezier 0.08 0.92 0.18 1.0"/>
+        <kf t="0.450000" v="1.0" e="cubicBezier 0.42 0.0 0.58 1.0"/>
+        <kf t="0.750000" v="1.0" e="cubicBezier 0.82 0.0 0.92 0.08"/>
+        <kf t="1.000000" v="0.0"/>
+      </property>
+      <property name="angle" type="float" value="90.000000"/>
+      <property name="feather" type="float" value="0.180000"/>
+    </effect>
+  </shape>
+  <text id="2" label="Label" startTime="0" endTime="1800" fillType="color" size="42.000000" font="googlefonts?name=Montserrat&amp;weight=800" wrapWidth="960" align="center">
+    <transform>
+      <location value="540.000000,1020.000000"/>
+    </transform>
+    <fillColor value="#FFFFFFFF"/>
+    <content>3D SPACE PARTICLES</content>
+  </text>
+</scene>

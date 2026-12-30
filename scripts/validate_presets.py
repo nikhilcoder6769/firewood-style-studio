@@ -47,6 +47,12 @@ VERIFIED_EFFECTS = {
     "com.alightcreative.effects.lift",
     "com.alightcreative.effects.noise",
     "com.alightcreative.effects.textprogress",
+    "com.alightcreative.effects.halftonedots",
+    "com.alightcreative.effects.edgeglow",
+    "com.alightcreative.effects.starfield3",
+    "com.alightcreative.effects.swirl4",
+    "com.alightcreative.effects.wavewarp2",
+    "com.alightcreative.effects.wipe2",
 }
 
 

@@ -1,0 +1,61 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<scene title="FTxFW CC 03 - Hybrid Dark Gloss HDR" width="1080" height="1200" exportWidth="1080" exportHeight="1200" bgcolor="#FF000000" totalTime="5000" fps="60" modifiedTime="1798604230670" amver="107" ffver="101" am="com.alightcreative.motion/5.0.0" amplatform="android">
+  <shape id="1" label="REPLACE THIS WITH YOUR CLIP" startTime="0" endTime="5000" fillType="color" s=".rect">
+    <transform>
+      <location value="540.000000,600.000000"/>
+    </transform>
+    <fillColor value="#FF3A4455"/>
+    <property name="size" type="vec2" value="1080.000000,1200.000000"/>
+  </shape>
+  <shape id="2" label="CC LAYER - FTxFW CC 03 - Hybrid Dark Gloss HDR" startTime="0" endTime="5000" fillType="color" s=".rect">
+    <transform>
+      <location value="540.000000,600.000000"/>
+    </transform>
+    <fillColor value="#FFFFFFFF"/>
+    <property name="size" type="vec2" value="1080.000000,1200.000000"/>
+    <effect id="com.alightcreative.effects.lift" locallyApplied="true">
+      <property name="fill" type="float" value="0.000000"/>
+    </effect>
+    <effect id="com.alightcreative.effects.exposure" locallyApplied="true">
+      <property name="exposure" type="float" value="-0.060000"/>
+      <property name="gamma" type="float" value="0.860000"/>
+      <property name="offset" type="float" value="-0.040000"/>
+    </effect>
+    <effect id="com.alightcreative.effects.brightcont2" locallyApplied="true">
+      <property name="brightness" type="float" value="0.000000"/>
+      <property name="contrast" type="float" value="0.320000"/>
+    </effect>
+    <effect id="com.alightcreative.effects.satvib" locallyApplied="true">
+      <property name="saturation" type="float" value="0.120000"/>
+      <property name="vib" type="float" value="1.340000"/>
+    </effect>
+    <effect id="com.alightcreative.effects.highlightshadow" locallyApplied="true">
+      <property name="highlights" type="float" value="1.240000"/>
+      <property name="shadows" type="float" value="0.680000"/>
+    </effect>
+    <effect id="com.alightcreative.effects.unsharpmask" locallyApplied="true">
+      <property name="strength" type="float" value="0.024000"/>
+      <property name="amount" type="float" value="0.880000"/>
+      <property name="threshold" type="float" value="0.120000"/>
+      <property name="showMask" type="bool" value="0"/>
+    </effect>
+    <effect id="com.alightcreative.effects.lightglow" locallyApplied="true">
+      <property name="strength" type="float" value="0.240000"/>
+      <property name="threshold" type="float" value="0.680000"/>
+      <property name="intensity" type="float" value="0.880000"/>
+      <property name="color" type="color" value="#FFFFF2E6"/>
+      <property name="blend" type="float" value="0.360000"/>
+      <property name="halo" type="float" value="0.120000"/>
+      <property name="alpha" type="float" value="0.460000"/>
+    </effect>
+    <effect id="com.alightcreative.effects.vignette" locallyApplied="true">
+      <property name="scale" type="float" value="0.920000"/>
+      <property name="roundness" type="float" value="1.380000"/>
+      <property name="feather" type="float" value="0.550000"/>
+      <property name="strength" type="float" value="0.740000"/>
+      <property name="tint" type="float" value="0.180000"/>
+      <property name="overlaycolor" type="color" value="#FF000000"/>
+      <property name="punchout" type="bool" value="0"/>
+    </effect>
+  </shape>
+</scene>

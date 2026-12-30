@@ -26,6 +26,7 @@ jobs:
       - name: Regenerate & strictly validate all Alight Motion XML presets
         run: |
           python3 scripts/generate_am_presets.py
+          python3 scripts/generate_fictic_presets.py
           python3 scripts/validate_presets.py
 
       - name: Generate 3D .cube LUTs & starter SFX/overlays

@@ -1,22 +1,22 @@
 # FireWood-Style Preset & Edit Studio
 
-A complete, lightweight **mobile + GitHub + Google Colab GPU** studio for creating **Alight Motion XML presets**, **3D `.cube` LUTs**, **automated beat-synced edits**, and **16:9 YouTube preset showcase videos** modeled on [FireWood Edits](https://www.youtube.com/@firewoodedits) style DNA.
+A complete, lightweight **mobile + GitHub + Google Colab GPU** studio for creating **Alight Motion XML presets**, **3D `.cube` LUTs**, **automated beat-synced edits**, and **16:9 YouTube preset showcase videos** modeled on both [FireWood Edits](https://www.youtube.com/@firewoodedits) and **FicTic Editz** (`@fictic_editz`) style DNA.
 
 > Every single Alight Motion `.xml` preset uses **100% APK-verified effect IDs & property names** (sourced from `boiniArun2006/alight-motion-xml-schema`) and is **strictly validated against `schemas/scene.xsd`** in CI.
 
 ---
 
-## What's Inside
+## What's Inside (42 Alight Motion XMLs + 9 Universal `.cube` LUTs)
 
-| Category | Count | Files |
+| Category | Count | Presets |
 |---|---|---|
-| **Alight Motion Shakes** | 7 XMLs | Hard Impact, AE Smooth Float, Turbulent Aura, Whip Snap Y, Micro Glitch, Pinch Bass Hit, **All-in-One Pack** |
-| **Alight Motion Transitions** | 6 XMLs | AE Zoom In-Out, Whip Slide Left, Spin Swirl Drop, Pinch Warp Punch, White Strobe Flash, **All-in-One Pack** |
-| **Alight Motion CC Grades** | 6 XMLs | Dark HDR (Signature), Teal & Orange Cinema, Glow Anime 4K, Moody B&W Aura, Nostalgia Warm Film, **All-in-One Pack** |
-| **Alight Motion Watermarks** | 5 XMLs | Clean Minimal, Glowing Accent Bar, Fiery Outro Wordmark, Corner Pill Badge, **Worst-to-Best Showcase** |
-| **Full Edit Templates** | 3 XMLs | Viral Short (`1080×1200@60fps`), Reverse Time Remap (`amver="108"` speed curve), 9×16 Phonk Aura |
-| **Universal 3D LUTs** | 6 `.cube` | Matching 33×33×33 LUTs for **Node Video, CapCut, DaVinci Resolve, AE, Premiere & FFmpeg** |
-| **Starter SFX & Overlays** | 10 files | Copyright-safe synthesized sub drop, impact hit, whoosh, riser, shutter, glitch + vignettes, flare & scanlines |
+| **Shakes** | 9 XMLs | FireWood: Hard Impact, AE Smooth Float, Turbulent Aura, Whip Snap Y, Micro Glitch, Pinch Bass Hit, Pack · **FicTic:** Twitch Shake, **Hybrid Slam Twitch** |
+| **Transitions** | 10 XMLs | FireWood: AE Zoom In-Out, Whip Slide Left, Spin Swirl Drop, Pinch Warp Punch, White Strobe Flash, Pack · **FicTic:** Microwave Rotation Zoom, **Black Bars CC Jaws**, Comic Halftone Pop, 3D Space Starfield Wipe |
+| **Color Corrections (CC)** | 9 XMLs | FireWood: Dark HDR (Signature), Teal & Orange, Glow Anime 4K, Moody B&W, Nostalgia Warm Film, Pack · **FicTic:** Glossy Cool 4K, Metallic Silver B&W, **Hybrid FireWood × FicTic HDR** |
+| **Watermarks & Text** | 9 XMLs | Clean Minimal, Glow Bar, Fiery Outro Wordmark, Corner Pill, Worst-to-Best, **FicTic Chrome Reveal**, **FicTic `MADE BY` Outro**, **FireWood Animated Neon Bar Loop**, **FicTic Gold Dialogue + Punch Word** |
+| **Full Edit Templates** | 5 XMLs | FireWood Viral Short (`1080×1200@60fps`), Reverse Time Remap (`amver="108"`), 9×16 Phonk Aura, **FicTic × FireWood Hybrid Short**, **FT×FW Master Pack** |
+| **Universal 3D LUTs** | 9 `.cube` | Matching 33×33×33 LUTs for **Node Video, CapCut, DaVinci Resolve, AE, Premiere & FFmpeg** |
+| **Starter SFX & Overlays** | 10 files | Synthesized sub drop, impact hit, whoosh, riser, shutter flash, glitch + vignettes, flare & scanlines |
 
 ---
 
