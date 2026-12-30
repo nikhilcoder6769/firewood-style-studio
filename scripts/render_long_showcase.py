@@ -51,10 +51,17 @@ def load_font(name: str, size: int) -> ImageFont.FreeTypeFont:
             try:
                 f = ImageFont.truetype(str(p), size)
                 if "VF" in p.name:
-                    try:
-                        f.set_variation_by_name("Bold")
-                    except Exception:
-                        pass
+                    for wname in ("Bold", "SemiBold", "Medium"):
+                        try:
+                            f.set_variation_by_name(wname)
+                            break
+                        except Exception:
+                            pass
+                    else:
+                        try:
+                            f.set_variation_by_axes([700])
+                        except Exception:
+                            pass
                 return f
             except Exception:
                 pass
@@ -111,10 +118,10 @@ def make_text_card_mp4(out: Path, src: Path, src_ss: float, w: int, h: int, fps:
             draw_rainbow_text(d, txt, w // 2, y, f)
             y += int(sz * 1.48)
         elif kind == "sub":
-            f = load_font("Montserrat-Italic-VF.ttf", sz)
+            f = load_font("Poppins-ExtraBoldItalic.ttf", int(sz * 0.92))
             bb = d.textbbox((0, 0), txt, font=f)
-            d.text(((w - (bb[2] - bb[0])) / 2 + 2, y + 2), txt, fill=(0, 0, 0, 220), font=f)
-            d.text(((w - (bb[2] - bb[0])) / 2, y), txt, fill=(238, 242, 250, 255), font=f)
+            d.text(((w - (bb[2] - bb[0])) / 2 + 2, y + 2), txt, fill=(0, 0, 0, 235), font=f)
+            d.text(((w - (bb[2] - bb[0])) / 2, y), txt, fill=(248, 250, 255, 255), font=f)
             y += int(sz * 1.55)
         elif kind == "big":
             f = load_font("Anton-Regular.ttf", sz)
