@@ -366,34 +366,67 @@ def build_fictic_and_hybrid() -> List[Path]:
     # 2. TRANSITIONS (Microwave Rotation Zoom + Black Bars Jaws + Comic Pop)
     # ------------------------------------------------------------------
     sc = make_scene("FT Trans 01 - Microwave Rotation Zoom", total_time=1400)
-    lay = add_rect(sc, 1, "COPY EFFECTS - Microwave Zoom", 0, 1400, fill_color="#FF1E222A",
-                   scale=[(0.0, "1.38,1.38", EASE_AE_SNAP_OUT), (0.45, "1.0,1.0", EASE_SMOOTH_IO),
-                          (0.70, "1.0,1.0", EASE_AE_SNAP_IN), (1.0, "1.42,1.42", None)],
-                   rotation=[(0.0, "-28.0", EASE_AE_SNAP_OUT), (0.45, "0.0", EASE_SMOOTH_IO),
-                             (0.70, "0.0", EASE_AE_SNAP_IN), (1.0, "28.0", None)])
+    # Exact FicTic S_BlurMoCurves graph: flat hold snapping violently at the cut!
+    EASE_MICROWAVE_IN = "cubicBezier 0.88 0.0 0.96 0.12"
+    EASE_MICROWAVE_OUT = "cubicBezier 0.04 0.88 0.12 1.0"
+    lay = add_rect(sc, 1, "COPY EFFECTS - Microwave Zoom (S_BlurMoCurves)", 0, 1400, fill_color="#FF1E222A",
+                   scale=[(0.0, "1.52,1.52", EASE_MICROWAVE_OUT), (0.42, "1.0,1.0", EASE_SMOOTH_IO),
+                          (0.62, "1.0,1.0", EASE_MICROWAVE_IN), (1.0, "1.58,1.58", None)],
+                   rotation=[(0.0, "-32.0", EASE_MICROWAVE_OUT), (0.42, "0.0", EASE_SMOOTH_IO),
+                             (0.62, "0.0", EASE_MICROWAVE_IN), (1.0, "32.0", None)])
     apply_fx_list(lay, ft_microwave_rotation_zoom())
     add_text(sc, 2, "Label", "MICROWAVE ROTATION ZOOM", 0, 1400, (540.0, 1020.0), size=38.0, color="#FF38BDF8")
     p = PRESETS / "transitions" / "trans_07_fictic_microwave_zoom.xml"
     save_scene(sc, p); created.append(p)
 
-    sc = make_scene("FT Trans 02 - Black Bars CC Jaws", total_time=2400)
+    sc = make_scene("FT Trans 02 - Black Bars CC Jaws (Torn)", total_time=2400)
     add_rect(sc, 1, "REPLACE WITH YOUR CLIP", 0, 2400, fill_color="#FF343B48")
     cc_j = add_rect(sc, 2, "CC - Glossy Cool 4K", 0, 2400, fill_color="#FFFFFFFF")
     apply_fx_list(cc_j, ft_cc_glossy_cool_4k())
-    # Top & Bottom cinematic black bars slamming shut like jaws!
-    add_rect(sc, 3, "Jaw Bar TOP", 0, 2400, width=1080, height=220, fill_color="#FF000000",
-             loc=[(0.0, "540.000000,-120.000000", EASE_AE_SNAP_OUT),
-                  (0.28, "540.000000,90.000000", EASE_SMOOTH_IO),
-                  (0.78, "540.000000,90.000000", EASE_AE_SNAP_IN),
-                  (1.0, "540.000000,-120.000000", None)])
-    add_rect(sc, 4, "Jaw Bar BOTTOM", 0, 2400, width=1080, height=220, fill_color="#FF000000",
-             loc=[(0.0, "540.000000,1320.000000", EASE_AE_SNAP_OUT),
-                  (0.28, "540.000000,1110.000000", EASE_SMOOTH_IO),
-                  (0.78, "540.000000,1110.000000", EASE_AE_SNAP_IN),
-                  (1.0, "540.000000,1320.000000", None)])
-    add_text(sc, 5, "Label", "BLACK BARS CC JAWS", 0, 2400, (540.0, 600.0), size=44.0,
+    # Real FicTic CC Jaws workflow: black bars + turbulent displace torn organic edges + U-curve!
+    torn_edges = [
+        ("com.alightcreative.effects.turbulentdisplace3", [
+            ("intensity", "float", "0.240000"),
+            ("evolution", "float", None, [(0.0, "0.0", EASE_LINEAR), (1.0, "3.8", None)]),
+            ("direction", "int", "4"),
+            ("scale", "float", "0.680000"),
+            ("stretch", "vec2", "2.600000,0.650000"),
+            ("seed", "float", "2.150000"),
+            ("singleAxis", "bool", "0"),
+            ("screenSpace", "bool", "0"),
+            ("octaves", "int", "5"),
+            ("offs", "float", "0.000000"),
+        ]),
+    ]
+    EASE_JAWS_U = "cubicBezier 0.16 0.92 0.22 1.0"
+    top_bar = add_rect(sc, 3, "CC Jaws TOP (Torn Edge)", 0, 2400, width=1160, height=260, fill_color="#FF000000",
+                       loc=[(0.0, "540.000000,-160.000000", EASE_JAWS_U),
+                            (0.28, "540.000000,82.000000", EASE_SMOOTH_IO),
+                            (0.76, "540.000000,82.000000", EASE_AE_SNAP_IN),
+                            (1.0, "540.000000,-160.000000", None)])
+    apply_fx_list(top_bar, torn_edges)
+    bot_bar = add_rect(sc, 4, "CC Jaws BOTTOM (Torn Edge)", 0, 2400, width=1160, height=260, fill_color="#FF000000",
+                       loc=[(0.0, "540.000000,1360.000000", EASE_JAWS_U),
+                            (0.28, "540.000000,1118.000000", EASE_SMOOTH_IO),
+                            (0.76, "540.000000,1118.000000", EASE_AE_SNAP_IN),
+                            (1.0, "540.000000,1360.000000", None)])
+    apply_fx_list(bot_bar, torn_edges)
+    add_text(sc, 5, "Label", "BLACK BARS CC JAWS (TORN)", 0, 2400, (540.0, 600.0), size=42.0,
              opacity=[(0.0, "0.0", EASE_AE_SNAP_OUT), (0.25, "0.95", EASE_SMOOTH_IO), (0.75, "0.95", EASE_SMOOTH_IO), (1.0, "0.0", None)])
     p = PRESETS / "transitions" / "trans_08_fictic_black_bars_jaws.xml"
+    save_scene(sc, p); created.append(p)
+
+    # NEW from hDrw2ufKsi0: Mask Freeze-Frame + Ghost Pop + Twitch + 1-Frame White Flash!
+    sc = make_scene("FT Trans 05 - Mask Freeze-Frame & Twitch", total_time=1500)
+    add_rect(sc, 1, "BG CLIP (FULL)", 0, 1500, fill_color="#FF202530")
+    ghost = add_rect(sc, 2, "MASKED SUBJECT CUTOUT (POP GHOST)", 0, 1500, width=760, height=960, center=(540.0, 620.0), fill_color="#FF3A4458",
+                     scale=[(0.0, "0.92,0.92", EASE_AE_SNAP_OUT), (0.30, "1.18,1.18", EASE_SMOOTH_IO), (1.0, "1.0,1.0", None)],
+                     opacity=[(0.0, "0.0", EASE_AE_SNAP_OUT), (0.14, "0.95", EASE_SMOOTH_IO), (0.65, "0.78", EASE_SMOOTH_IO), (1.0, "0.0", None)])
+    apply_fx_list(ghost, ft_twitch_shake())
+    add_rect(sc, 3, "1-FRAME WHITE FLASH", 0, 120, fill_color="#FFFFFFFF",
+             opacity=[(0.0, "1.0", EASE_AE_SNAP_OUT), (1.0, "0.0", None)])
+    add_text(sc, 4, "Label", "MASK FREEZE + TWITCH", 0, 1500, (540.0, 1060.0), size=40.0, color="#FF38BDF8")
+    p = PRESETS / "transitions" / "trans_11_fictic_mask_freeze_twitch.xml"
     save_scene(sc, p); created.append(p)
 
     sc = make_scene("FT Trans 03 - Comic Halftone Pop", total_time=1200)
@@ -648,6 +681,43 @@ def build_fictic_and_hybrid() -> List[Path]:
         add_text(sc_m, i * 10 + 1, f"Tag {i}", lbl, s, e, (540.0, 1060.0), size=36.0, color=col)
     p = PRESETS / "templates" / "tpl_05_fictic_firewood_master_pack.xml"
     save_scene(sc_m, p); created.append(p)
+
+    # NEW from A8tMJ4Lotmg + bJ8hkBO4Sq4: Exact Twixtor 150->35->150 & 200->30->200 + 5-Step Reverse Staircase!
+    sc_v = make_scene("FTxFW Template 06 - Velocity Twixtor Pack", width=1080, height=1200, total_time=9000, fps=60, amver=108)
+    add_bookmark(sc_v, 0)
+    add_bookmark(sc_v, 3000)
+    add_bookmark(sc_v, 6000)
+    c1 = add_rect(sc_v, 1, "SPEED 1 - FICTIC 150 -> 35 -> 150", 0, 3000, fill_color="#FF242E3B")
+    add_prop(c1, "speed", "float", kfs=[
+        (0.00, "1.500000", EASE_AE_SNAP_OUT),
+        (0.45, "0.350000", EASE_AE_FLOW),
+        (1.00, "1.500000", None),
+    ])
+    apply_fx_list(c1, [fx_tile_mirror(), fx_motion_blur(2.0)])
+    add_text(sc_v, 2, "Label 1", "TWIXTOR 150 -> 35 -> 150", 0, 3000, (540.0, 1060.0), size=38.0, color="#FF38BDF8")
+
+    c2 = add_rect(sc_v, 3, "SPEED 2 - FICTIC 200 -> 30 -> 200", 3000, 6000, fill_color="#FF242E3B")
+    add_prop(c2, "speed", "float", kfs=[
+        (0.00, "2.000000", EASE_AE_SNAP_OUT),
+        (0.42, "0.300000", EASE_AE_FLOW),
+        (1.00, "2.000000", None),
+    ])
+    apply_fx_list(c2, [fx_tile_mirror(), fx_motion_blur(2.4)])
+    add_text(sc_v, 4, "Label 2", "TWIXTOR 200 -> 30 -> 200", 3000, 6000, (540.0, 1060.0), size=38.0, color="#FF38BDF8")
+
+    c3 = add_rect(sc_v, 5, "SPEED 3 - FIREWOOD 5-STEP REVERSE STAIRCASE", 6000, 9000, fill_color="#FF2B2430")
+    add_prop(c3, "speed", "float", kfs=[
+        (0.00, "0.280000", EASE_AE_SNAP_IN),
+        (0.22, "0.620000", EASE_AE_SNAP_IN),
+        (0.44, "1.150000", EASE_AE_SNAP_IN),
+        (0.68, "1.850000", EASE_AE_SNAP_IN),
+        (0.86, "2.650000", EASE_AE_SNAP_IN),
+        (1.00, "3.200000", None),
+    ])
+    apply_fx_list(c3, [fx_tile_mirror(), fx_motion_blur(2.2)])
+    add_text(sc_v, 6, "Label 3", "5-STEP REVERSE STAIRCASE", 6000, 9000, (540.0, 1060.0), size=38.0, color="#FFFF6A1A")
+    p = PRESETS / "templates" / "tpl_06_twixtor_velocity_pack.xml"
+    save_scene(sc_v, p); created.append(p)
 
     return created
 

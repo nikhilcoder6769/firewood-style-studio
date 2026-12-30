@@ -1,0 +1,103 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<scene title="FT Trans 05 - Mask Freeze-Frame &amp; Twitch" width="1080" height="1200" exportWidth="1080" exportHeight="1200" bgcolor="#FF000000" totalTime="1500" fps="60" modifiedTime="1798604761216" amver="107" ffver="101" am="com.alightcreative.motion/5.0.0" amplatform="android">
+  <shape id="1" label="BG CLIP (FULL)" startTime="0" endTime="1500" fillType="color" s=".rect">
+    <transform>
+      <location value="540.000000,600.000000"/>
+    </transform>
+    <fillColor value="#FF202530"/>
+    <property name="size" type="vec2" value="1080.000000,1200.000000"/>
+  </shape>
+  <shape id="2" label="MASKED SUBJECT CUTOUT (POP GHOST)" startTime="0" endTime="1500" fillType="color" s=".rect">
+    <transform>
+      <location value="540.000000,620.000000"/>
+      <scale>
+        <kf t="0.000000" v="0.92,0.92" e="cubicBezier 0.08 0.92 0.18 1.0"/>
+        <kf t="0.300000" v="1.18,1.18" e="cubicBezier 0.42 0.0 0.58 1.0"/>
+        <kf t="1.000000" v="1.0,1.0"/>
+      </scale>
+      <opacity>
+        <kf t="0.000000" v="0.0" e="cubicBezier 0.08 0.92 0.18 1.0"/>
+        <kf t="0.140000" v="0.95" e="cubicBezier 0.42 0.0 0.58 1.0"/>
+        <kf t="0.650000" v="0.78" e="cubicBezier 0.42 0.0 0.58 1.0"/>
+        <kf t="1.000000" v="0.0"/>
+      </opacity>
+    </transform>
+    <fillColor value="#FF3A4458"/>
+    <property name="size" type="vec2" value="760.000000,960.000000"/>
+    <effect id="com.alightcreative.effects.tile" locallyApplied="true">
+      <property name="scale" type="float" value="1.000000"/>
+      <property name="phase" type="float" value="0.000000"/>
+      <property name="mirror" type="bool" value="1"/>
+      <property name="vertoffs" type="bool" value="0"/>
+      <property name="angle" type="float" value="0.000000"/>
+    </effect>
+    <effect id="com.alightcreative.effects.shake2" locallyApplied="true">
+      <property name="mag" type="float">
+        <kf t="0.000000" v="240.000000" e="cubicBezier 0.08 0.92 0.18 1.0"/>
+        <kf t="0.180000" v="95.000000" e="cubicBezier 0.08 0.92 0.18 1.0"/>
+        <kf t="0.450000" v="28.000000" e="cubicBezier 0.42 0.0 0.58 1.0"/>
+        <kf t="1.000000" v="0.000000"/>
+      </property>
+      <property name="freq" type="float" value="16.500000"/>
+      <property name="evolution" type="float">
+        <kf t="0.000000" v="0.000000" e="linear"/>
+        <kf t="1.000000" v="5.200000"/>
+      </property>
+      <property name="seed" type="float" value="1.370000"/>
+      <property name="angle" type="float" value="22.000000"/>
+      <property name="slack" type="float" value="0.180000"/>
+      <property name="zshake" type="float" value="2.600000"/>
+    </effect>
+    <effect id="com.alightcreative.effects.rgbsep" locallyApplied="true">
+      <property name="strength" type="float">
+        <kf t="0.000000" v="0.260000" e="cubicBezier 0.08 0.92 0.18 1.0"/>
+        <kf t="0.240000" v="0.040000" e="cubicBezier 0.42 0.0 0.58 1.0"/>
+        <kf t="1.000000" v="0.000000"/>
+      </property>
+      <property name="angle" type="float" value="8.000000"/>
+      <property name="centerChannel" type="int" value="1"/>
+      <property name="mode" type="int" value="2"/>
+    </effect>
+    <effect id="com.alightcreative.effects.exposure" locallyApplied="true">
+      <property name="exposure" type="float">
+        <kf t="0.000000" v="1.350000" e="cubicBezier 0.08 0.92 0.18 1.0"/>
+        <kf t="0.220000" v="0.000000"/>
+      </property>
+      <property name="gamma" type="float" value="1.000000"/>
+      <property name="offset" type="float" value="0.000000"/>
+    </effect>
+    <effect id="com.alightcreative.effects.flicker" locallyApplied="true">
+      <property name="freq" type="float" value="12.000000"/>
+      <property name="mag" type="float">
+        <kf t="0.000000" v="0.450000" e="cubicBezier 0.08 0.92 0.18 1.0"/>
+        <kf t="0.300000" v="0.000000"/>
+      </property>
+      <property name="seed" type="float" value="0.730000"/>
+      <property name="basis" type="int" value="0"/>
+    </effect>
+    <effect id="com.alightcreative.effects.motionblur4" locallyApplied="true">
+      <property name="tune" type="float" value="2.400000"/>
+      <property name="usePos" type="bool" value="1"/>
+      <property name="useScale" type="bool" value="1"/>
+      <property name="useAngle" type="bool" value="1"/>
+    </effect>
+  </shape>
+  <shape id="3" label="1-FRAME WHITE FLASH" startTime="0" endTime="120" fillType="color" s=".rect">
+    <transform>
+      <location value="540.000000,600.000000"/>
+      <opacity>
+        <kf t="0.000000" v="1.0" e="cubicBezier 0.08 0.92 0.18 1.0"/>
+        <kf t="1.000000" v="0.0"/>
+      </opacity>
+    </transform>
+    <fillColor value="#FFFFFFFF"/>
+    <property name="size" type="vec2" value="1080.000000,1200.000000"/>
+  </shape>
+  <text id="4" label="Label" startTime="0" endTime="1500" fillType="color" size="40.000000" font="googlefonts?name=Montserrat&amp;weight=800" wrapWidth="960" align="center">
+    <transform>
+      <location value="540.000000,1060.000000"/>
+    </transform>
+    <fillColor value="#FF38BDF8"/>
+    <content>MASK FREEZE + TWITCH</content>
+  </text>
+</scene>

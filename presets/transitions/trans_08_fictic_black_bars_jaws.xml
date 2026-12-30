@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<scene title="FT Trans 02 - Black Bars CC Jaws" width="1080" height="1200" exportWidth="1080" exportHeight="1200" bgcolor="#FF000000" totalTime="2400" fps="60" modifiedTime="1798604230655" amver="107" ffver="101" am="com.alightcreative.motion/5.0.0" amplatform="android">
+<scene title="FT Trans 02 - Black Bars CC Jaws (Torn)" width="1080" height="1200" exportWidth="1080" exportHeight="1200" bgcolor="#FF000000" totalTime="2400" fps="60" modifiedTime="1798604761211" amver="107" ffver="101" am="com.alightcreative.motion/5.0.0" amplatform="android">
   <shape id="1" label="REPLACE WITH YOUR CLIP" startTime="0" endTime="2400" fillType="color" s=".rect">
     <transform>
       <location value="540.000000,600.000000"/>
@@ -70,31 +70,61 @@
       <property name="punchout" type="bool" value="0"/>
     </effect>
   </shape>
-  <shape id="3" label="Jaw Bar TOP" startTime="0" endTime="2400" fillType="color" s=".rect">
+  <shape id="3" label="CC Jaws TOP (Torn Edge)" startTime="0" endTime="2400" fillType="color" s=".rect">
     <transform>
       <location>
-        <kf t="0.000000" v="540.000000,-120.000000" e="cubicBezier 0.08 0.92 0.18 1.0"/>
-        <kf t="0.280000" v="540.000000,90.000000" e="cubicBezier 0.42 0.0 0.58 1.0"/>
-        <kf t="0.780000" v="540.000000,90.000000" e="cubicBezier 0.82 0.0 0.92 0.08"/>
-        <kf t="1.000000" v="540.000000,-120.000000"/>
+        <kf t="0.000000" v="540.000000,-160.000000" e="cubicBezier 0.16 0.92 0.22 1.0"/>
+        <kf t="0.280000" v="540.000000,82.000000" e="cubicBezier 0.42 0.0 0.58 1.0"/>
+        <kf t="0.760000" v="540.000000,82.000000" e="cubicBezier 0.82 0.0 0.92 0.08"/>
+        <kf t="1.000000" v="540.000000,-160.000000"/>
       </location>
     </transform>
     <fillColor value="#FF000000"/>
-    <property name="size" type="vec2" value="1080.000000,220.000000"/>
+    <property name="size" type="vec2" value="1160.000000,260.000000"/>
+    <effect id="com.alightcreative.effects.turbulentdisplace3" locallyApplied="true">
+      <property name="intensity" type="float" value="0.240000"/>
+      <property name="evolution" type="float">
+        <kf t="0.000000" v="0.0" e="linear"/>
+        <kf t="1.000000" v="3.8"/>
+      </property>
+      <property name="direction" type="int" value="4"/>
+      <property name="scale" type="float" value="0.680000"/>
+      <property name="stretch" type="vec2" value="2.600000,0.650000"/>
+      <property name="seed" type="float" value="2.150000"/>
+      <property name="singleAxis" type="bool" value="0"/>
+      <property name="screenSpace" type="bool" value="0"/>
+      <property name="octaves" type="int" value="5"/>
+      <property name="offs" type="float" value="0.000000"/>
+    </effect>
   </shape>
-  <shape id="4" label="Jaw Bar BOTTOM" startTime="0" endTime="2400" fillType="color" s=".rect">
+  <shape id="4" label="CC Jaws BOTTOM (Torn Edge)" startTime="0" endTime="2400" fillType="color" s=".rect">
     <transform>
       <location>
-        <kf t="0.000000" v="540.000000,1320.000000" e="cubicBezier 0.08 0.92 0.18 1.0"/>
-        <kf t="0.280000" v="540.000000,1110.000000" e="cubicBezier 0.42 0.0 0.58 1.0"/>
-        <kf t="0.780000" v="540.000000,1110.000000" e="cubicBezier 0.82 0.0 0.92 0.08"/>
-        <kf t="1.000000" v="540.000000,1320.000000"/>
+        <kf t="0.000000" v="540.000000,1360.000000" e="cubicBezier 0.16 0.92 0.22 1.0"/>
+        <kf t="0.280000" v="540.000000,1118.000000" e="cubicBezier 0.42 0.0 0.58 1.0"/>
+        <kf t="0.760000" v="540.000000,1118.000000" e="cubicBezier 0.82 0.0 0.92 0.08"/>
+        <kf t="1.000000" v="540.000000,1360.000000"/>
       </location>
     </transform>
     <fillColor value="#FF000000"/>
-    <property name="size" type="vec2" value="1080.000000,220.000000"/>
+    <property name="size" type="vec2" value="1160.000000,260.000000"/>
+    <effect id="com.alightcreative.effects.turbulentdisplace3" locallyApplied="true">
+      <property name="intensity" type="float" value="0.240000"/>
+      <property name="evolution" type="float">
+        <kf t="0.000000" v="0.0" e="linear"/>
+        <kf t="1.000000" v="3.8"/>
+      </property>
+      <property name="direction" type="int" value="4"/>
+      <property name="scale" type="float" value="0.680000"/>
+      <property name="stretch" type="vec2" value="2.600000,0.650000"/>
+      <property name="seed" type="float" value="2.150000"/>
+      <property name="singleAxis" type="bool" value="0"/>
+      <property name="screenSpace" type="bool" value="0"/>
+      <property name="octaves" type="int" value="5"/>
+      <property name="offs" type="float" value="0.000000"/>
+    </effect>
   </shape>
-  <text id="5" label="Label" startTime="0" endTime="2400" fillType="color" size="44.000000" font="googlefonts?name=Montserrat&amp;weight=800" wrapWidth="960" align="center">
+  <text id="5" label="Label" startTime="0" endTime="2400" fillType="color" size="42.000000" font="googlefonts?name=Montserrat&amp;weight=800" wrapWidth="960" align="center">
     <transform>
       <location value="540.000000,600.000000"/>
       <opacity>
@@ -105,6 +135,6 @@
       </opacity>
     </transform>
     <fillColor value="#FFFFFFFF"/>
-    <content>BLACK BARS CC JAWS</content>
+    <content>BLACK BARS CC JAWS (TORN)</content>
   </text>
 </scene>

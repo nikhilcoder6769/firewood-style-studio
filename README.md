@@ -6,15 +6,15 @@ A complete, lightweight **mobile + GitHub + Google Colab GPU** studio for creati
 
 ---
 
-## What's Inside (42 Alight Motion XMLs + 9 Universal `.cube` LUTs)
+## What's Inside (44 Alight Motion XMLs + 9 Universal `.cube` LUTs)
 
 | Category | Count | Presets |
 |---|---|---|
 | **Shakes** | 9 XMLs | FireWood: Hard Impact, AE Smooth Float, Turbulent Aura, Whip Snap Y, Micro Glitch, Pinch Bass Hit, Pack · **FicTic:** Twitch Shake, **Hybrid Slam Twitch** |
-| **Transitions** | 10 XMLs | FireWood: AE Zoom In-Out, Whip Slide Left, Spin Swirl Drop, Pinch Warp Punch, White Strobe Flash, Pack · **FicTic:** Microwave Rotation Zoom, **Black Bars CC Jaws**, Comic Halftone Pop, 3D Space Starfield Wipe |
+| **Transitions** | 11 XMLs | FireWood: AE Zoom In-Out, Whip Slide Left, Spin Swirl Drop, Pinch Warp Punch, White Strobe Flash, Pack · **FicTic:** Microwave Rotation Zoom (`S_BlurMoCurves`), **Torn Black Bars CC Jaws**, Comic Halftone Pop, 3D Space Starfield Wipe, **Mask Freeze-Frame & Twitch** |
 | **Color Corrections (CC)** | 9 XMLs | FireWood: Dark HDR (Signature), Teal & Orange, Glow Anime 4K, Moody B&W, Nostalgia Warm Film, Pack · **FicTic:** Glossy Cool 4K, Metallic Silver B&W, **Hybrid FireWood × FicTic HDR** |
 | **Watermarks & Text** | 9 XMLs | Clean Minimal, Glow Bar, Fiery Outro Wordmark, Corner Pill, Worst-to-Best, **FicTic Chrome Reveal**, **FicTic `MADE BY` Outro**, **FireWood Animated Neon Bar Loop**, **FicTic Gold Dialogue + Punch Word** |
-| **Full Edit Templates** | 5 XMLs | FireWood Viral Short (`1080×1200@60fps`), Reverse Time Remap (`amver="108"`), 9×16 Phonk Aura, **FicTic × FireWood Hybrid Short**, **FT×FW Master Pack** |
+| **Full Edit Templates** | 6 XMLs | FireWood Viral Short (`1080×1200@60fps`), Reverse Time Remap (`amver="108"`), 9×16 Phonk Aura, **FicTic × FireWood Hybrid Short**, **FT×FW Master Pack**, **Twixtor Velocity Pack (`150→35→150` / `200→30→200` / 5-Step Staircase)** |
 | **Universal 3D LUTs** | 9 `.cube` | Matching 33×33×33 LUTs for **Node Video, CapCut, DaVinci Resolve, AE, Premiere & FFmpeg** |
 | **Starter SFX & Overlays** | 10 files | Synthesized sub drop, impact hit, whoosh, riser, shutter flash, glitch + vignettes, flare & scanlines |
 
